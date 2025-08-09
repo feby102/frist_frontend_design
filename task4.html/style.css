@@ -1,0 +1,397 @@
+body{
+  background-color:white;
+    font-family: Arial, sans-serif;
+    margin:0;
+}
+
+.header{
+    background-color: #f3f4f6;
+ display: flex;
+ align-items:center;
+   justify-content: space-between;
+  padding: 35px 200px;
+}
+.header img{
+display: flex;
+width: 50px;
+height: 50px;
+
+}
+.shoplink{
+  display: flex;
+   gap: 40px;  
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+   
+}
+.shoplinka:hover {
+  text-decoration:  none;
+}
+.shoplink a {
+  color: black;             
+  text-decoration: none;    
+  font-weight: bold;       
+}
+
+
+.link{
+  display: flex;
+   gap: 40px;  
+  text-decoration: none;
+   
+}
+.link a:hover {
+  text-decoration:  none;
+}
+.link a {
+  color: black;             
+  text-decoration: none;    
+  font-weight: bold;       
+}
+
+
+.logo-area{
+display: flex;
+align-items: center;
+gap: 10px;
+
+}
+.logo-area h4 {
+  margin: 0;
+  font-size: 20px;
+  color: #333;
+}
+
+.home{
+    background-color: #f3f4f6;
+    padding: 60px 100px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.left{
+justify-content: left;
+margin-left: 70px;
+}
+.left strong{
+font-size: 89px;
+
+}
+.right img{
+    width: 450px;
+    height: 400px;
+    margin-right: 70px;
+}
+.but{
+display: flex;
+width: 400px;
+height: 40px;
+ padding: 50px;
+ gap : 10px;
+}
+.shop,.contact{
+width: 150px;
+height: 40px;
+color: white;
+
+}
+.contact{
+  background-color: black;
+border-color:  black;   
+}
+.shop{
+  background-color: chocolate;
+border-color:chocolate ;
+}
+.contact:hover{
+  background-color: white;
+  color: black;
+}
+.shop:hover{
+  background-color: white;
+  color: black;
+}
+.service{
+   min-width: 1200px;
+  margin: 0 auto;
+   
+   justify-content: center ;
+  align-items: center;
+  gap: 30px;
+ 
+}
+.title{
+text-align : center;
+  font-weight: 700;       
+  font-size: 30px;
+}
+.p{
+
+ text-align : center;
+ margin-bottom: 100px;
+}
+
+
+ .box-container {
+  display: flex;               
+  justify-content: center;     
+  gap: 30px;                   
+  margin-top: 30px;
+  
+}
+
+
+.box {
+  width: 300px;
+  height: 300px;
+  background-color: #f3f4f6;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.box img{
+width: 80px; ;
+height: 80px;;
+
+}
+.box h3{
+  color: coral;
+  font-weight: 50px;
+  
+}
+.box:hover{
+   border-top: 10px solid tomato;
+}
+.read{
+  width: 120px;
+  height: 40px;
+  background-color: black;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 50px auto 0; 
+   cursor: pointer;
+   font-size: 15px;
+}
+ .fruit {
+  padding: 50px 150px;
+  display: flex;
+  flex-direction: column;
+  /* gap: 10px; */
+}
+
+.fruit-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 30px;
+}
+
+.fruit-box .text {
+  flex: 1;
+}
+
+.fruit-box .img img {
+  width: 180px;
+  height: auto;
+}
+
+.best {
+  font-weight: bold;
+  font-size: 25px;
+  margin-bottom: 30px;
+  
+}
+
+.desc {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+  .fruit .buy {
+  background-color: black; 
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  width: fit-content;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.fruit .buy:hover {
+  background-color: white;
+  color: black; 
+  border: 1px solid black;
+}
+
+ .div{
+  position: relative;
+  width: 100%;
+}
+
+.testy{
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+ .text1 {
+  position: absolute;
+  top: 50%;            
+  left: 50%;              
+  transform: translate(-50%, -50%);  
+  color: white;
+  text-align: center;
+  font-size: 90px;
+  font-weight: bold;
+  margin: 0;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+  width: 100%;  
+  padding: 0 30px;  
+  box-sizing: border-box;  
+ }
+ .div2{
+  position: relative;
+  width: 100%;
+  height: 500px;  
+}
+
+ .client{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 250px;
+  height: 200;  
+  
+}
+.t{
+   padding: 50px 150px;
+}
+.n{
+  font-size: 25px;
+  text-align: center;
+}
+.nd{
+text-align: center;
+}
+.contact-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+   
+}
+
+.form-container {
+  flex: 1;
+  padding: 60px;
+}
+
+h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+   padding-left: 60px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  padding-left: 60px;
+}
+
+input, textarea {
+  border: none;
+  border-bottom: 2px solid #333;
+  outline: none;
+  padding: 10px 5px;
+  font-size: 16px;
+  margin-bottom: 20px;
+  background: transparent;
+}
+
+textarea {
+  resize: none;
+  height: 100px;
+}
+
+button {
+  background-color: #ff5722;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 100px;
+}
+
+button:hover {
+  background-color: #e64a19;
+}
+
+.image-container {
+  flex: 1;
+  display: flex;
+  justify-content:end  ;
+  align-items: center;
+}
+
+.image-container img {
+  width: 100%;
+  height: auto;
+  max-width: 200px;
+   align-items: end;
+}
+ .footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 40px 200px;
+}
+
+.b1, .b2, .b3, .b4 {
+    width: 200px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.social-icons img {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+
+.s {
+    font-size: 20px;
+    display: block;
+    margin-bottom: 5px;
+    text-align: start;
+}
+
+.subscribe-form input {
+    border: none;
+    border-bottom: 2px solid black;
+    padding: 5px;
+    width: 100%;
+    outline: none;
+    margin-bottom: 10px;
+}
+
+.subscribe-form button {
+    background-color: orange;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+}

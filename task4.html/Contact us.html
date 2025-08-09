@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    body{
+  background-color:white;
+    font-family: Arial, sans-serif;
+    margin:0;
+}
+
+.header{
+    background-color: #f3f4f6;
+ display: flex;
+ align-items:center;
+   justify-content: space-between;
+  padding: 35px 200px;
+}
+.header img{
+display: flex;
+width: 50px;
+height: 50px;
+
+}
+.shoplink{
+  display: flex;
+   gap: 40px;  
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+   
+}
+.shoplinka:hover {
+  text-decoration:  none;
+}
+.shoplink a {
+  color: black;             
+  text-decoration: none;    
+  font-weight: bold;       
+}
+
+
+.link{
+  display: flex;
+   gap: 40px;  
+  text-decoration: none;
+   
+}
+.link a:hover {
+  text-decoration:  none;
+}
+.link a {
+  color: black;             
+  text-decoration: none;    
+  font-weight: bold;       
+}
+
+
+.logo-area{
+display: flex;
+align-items: center;
+gap: 10px;
+
+}
+.logo-area h4 {
+  margin: 0;
+  font-size: 20px;
+  color: #333;
+}
+
+.home{
+    background-color: #f3f4f6;
+    padding: 60px 100px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.left{
+justify-content: left;
+margin-left: 70px;
+}
+.left strong{
+font-size: 89px;
+
+}
+.right img{
+    width: 450px;
+    height: 400px;
+    margin-right: 70px;
+}
+.but{
+display: flex;
+width: 400px;
+height: 40px;
+ padding: 50px;
+ gap : 10px;
+}
+.contact-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+   
+}
+
+.form-container {
+  flex: 1;
+  padding: 60px;
+}
+
+h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+   padding-left: 60px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  padding-left: 60px;
+}
+
+input, textarea {
+  border: none;
+  border-bottom: 2px solid #333;
+  outline: none;
+  padding: 10px 5px;
+  font-size: 16px;
+  margin-bottom: 20px;
+  background: transparent;
+}
+
+textarea {
+  resize: none;
+  height: 100px;
+}
+
+button {
+  background-color: #ff5722;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 100px;
+}
+
+button:hover {
+  background-color: #e64a19;
+}
+
+.image-container {
+  flex: 1;
+  display: flex;
+  justify-content:end  ;
+  align-items: center;
+}
+
+.image-container img {
+  width: 100%;
+  height: auto;
+  max-width: 200px;
+   align-items: end;
+}
+ .footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 40px 200px;
+}
+
+.b1, .b2, .b3, .b4 {
+    width: 200px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.social-icons img {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+
+.s {
+    font-size: 20px;
+    display: block;
+    margin-bottom: 5px;
+    text-align: start;
+}
+
+.subscribe-form input {
+    border: none;
+    border-bottom: 2px solid black;
+    padding: 5px;
+    width: 100%;
+    outline: none;
+    margin-bottom: 10px;
+}
+
+.subscribe-form button {
+    background-color: orange;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+</style>
+</head>
+<body>
+
+   <div>
+        <header class="header">
+  <div class="logo-area">
+    <img src="D:\back end.php\html iti\task4.html\Lab\images\logo.png" alt="logo">
+    <a href="fruits shop.html" class="shoplink">Fruits Shop</a>
+    <!-- <h4>Fruits Shop</h4> -->
+  </div>
+
+  <nav class="link">
+    <a href="Home.html">Home</a>
+    <a href="Fruit.html">Fruit</a>
+    <a href="Services.html">Services</a>
+    <a href="Contact us.html">Contact us</a>
+    <img src="D:\back end.php\html iti\task4.html\Lab\images\search.png" alt="search" style="width: 20px;height: 20px;">
+  </nav>
+</header>
+
+    
+    </div>
+  <div class="contact-section">
+  <div class="form-container">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Name" required>
+      <input type="tel" placeholder="Phone Number" required>
+      <input type="email" placeholder="Email" required>
+      <textarea placeholder="Message" required></textarea>
+      <button type="submit">SEND</button>
+    </form>
+  </div>
+
+  <div class="image-container">
+    <img src="D:\back end.php\html iti\task4.html\Lab\images\orange-dish.png"  alt="Lemon slices">
+  </div>
+</div>
+
+   
+   
+ <div class="footer">
+    <div class="b1">
+        <h4>Fruits</h4>
+        <p>randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum,</p>
+    </div>
+    <div class="b2">
+        <h4>Services</h4>
+        <p>randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum,</p>
+    </div>
+    <div class="b3">
+        <h4>List</h4>
+        <p>randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum,</p>
+    </div>
+    <div class="b4">
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+            <img src="D:\back end.php\html iti\task4.html\Lab\images\fb.png" alt="Facebook">
+            <img src= "D:\back end.php\html iti\task4.html\Lab\images\twitter.png" alt="Twitter">
+            <img src= "D:\back end.php\html iti\task4.html\Lab\images\linkedin.png" alt="LinkedIn">
+            <img src= "D:\back end.php\html iti\task4.html\Lab\images\instagram.png"alt="Instagram">
+        </div>
+
+        <form method="get" class="subscribe-form">
+            <label class="s">Subscribe Now</label>
+            <input type="text" name="Subscribe Now">
+            <button type="submit">Subscribe</button>
+        </form>
+    </div>
+</div>
+  
+</body>
+</html>
